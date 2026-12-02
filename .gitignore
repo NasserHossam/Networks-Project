@@ -1,0 +1,9 @@
+# Packet Tracer / EVE-NG temporary files
+*.pkt.bak
+*.tmp
+~$*
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
